@@ -1,0 +1,322 @@
+[
+  {
+    "id": "dart-01",
+    "deck": "Dart & Flutter",
+    "prompt": "Which keyword is used to declare a variable whose value cannot be reassigned?",
+    "options": ["var", "final", "dynamic", "late"],
+    "correctIndex": 1,
+    "explanation": "The final keyword allows a variable to be assigned only once."
+  },
+  {
+    "id": "dart-02",
+    "deck": "Dart & Flutter",
+    "prompt": "Which widget is used to arrange its children vertically?",
+    "options": ["Row", "Stack", "Column", "Wrap"],
+    "correctIndex": 2,
+    "explanation": "Column arranges its children vertically, from top to bottom."
+  },
+  {
+    "id": "dart-03",
+    "deck": "Dart & Flutter",
+    "prompt": "What is the purpose of the setState() method?",
+    "options": [
+      "Navigate to another screen",
+      "Update the UI after changing state",
+      "Create a new widget",
+      "Delete a widget"
+    ],
+    "correctIndex": 1,
+    "explanation": "setState() tells Flutter that the internal state has changed and the widget needs to rebuild."
+  },
+  {
+    "id": "dart-04",
+    "deck": "Dart & Flutter",
+    "prompt": "Which widget allows a user to scroll through a list of items?",
+    "options": ["Container", "ListView", "Expanded", "Center"],
+    "correctIndex": 1,
+    "explanation": "ListView displays a scrollable list of widgets."
+  },
+  {
+    "id": "dart-05",
+    "deck": "Dart & Flutter",
+    "prompt": "What does the async keyword indicate in Dart?",
+    "options": [
+      "The function returns an integer",
+      "The function runs only once",
+      "The function can perform asynchronous operations",
+      "The function cannot return a value"
+    ],
+    "correctIndex": 2,
+    "explanation": "The async keyword allows a function to use await and perform asynchronous operations."
+  },
+  {
+    "id": "dart-06",
+    "deck": "Dart & Flutter",
+    "prompt": "Which keyword is used to handle asynchronous results in Dart?",
+    "options": ["yield", "await", "defer", "sync"],
+    "correctIndex": 1,
+    "explanation": "The await keyword pauses execution of an async function until a Future completes."
+  },
+  {
+    "id": "dart-07",
+    "deck": "Dart & Flutter",
+    "prompt": "Which widget is commonly used as the basic structure of a Material Design application screen?",
+    "options": ["Scaffold", "Padding", "SizedBox", "Text"],
+    "correctIndex": 0,
+    "explanation": "Scaffold provides a basic Material Design layout structure, including app bars, body, drawers, and floating action buttons."
+  },
+  {
+    "id": "dart-08",
+    "deck": "Dart & Flutter",
+    "prompt": "What is the difference between StatelessWidget and StatefulWidget?",
+    "options": [
+      "StatelessWidget cannot have children",
+      "StatefulWidget cannot display text",
+      "StatefulWidget can maintain mutable state",
+      "StatelessWidget is always faster"
+    ],
+    "correctIndex": 2,
+    "explanation": "StatefulWidget works with a State object that can hold mutable state and trigger UI updates."
+  },
+  {
+    "id": "dart-09",
+    "deck": "Dart & Flutter",
+    "prompt": "Which method is used to navigate to a new screen using Navigator?",
+    "options": [
+      "Navigator.push()",
+      "Navigator.open()",
+      "Navigator.start()",
+      "Navigator.create()"
+    ],
+    "correctIndex": 0,
+    "explanation": "Navigator.push() adds a new route to the navigation stack."
+  },
+  {
+    "id": "dart-10",
+    "deck": "Dart & Flutter",
+    "prompt": "What does the Expanded widget do inside a Row or Column?",
+    "options": [
+      "Adds scrolling",
+      "Makes a child take available remaining space",
+      "Changes the background color",
+      "Adds padding around a widget"
+    ],
+    "correctIndex": 1,
+    "explanation": "Expanded makes a child fill the available remaining space along the main axis of a Row or Column."
+  },
+  {
+    "id": "algo-01",
+    "deck": "Algorithms",
+    "prompt": "What is the time complexity of binary search on a sorted array of n elements?",
+    "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+    "correctIndex": 1,
+    "explanation": "Binary search halves the search range at every step, so it takes O(log n) time."
+  },
+  {
+    "id": "algo-02",
+    "deck": "Algorithms",
+    "prompt": "Which data structure follows the First In, First Out (FIFO) principle?",
+    "options": ["Stack", "Queue", "Tree", "Graph"],
+    "correctIndex": 1,
+    "explanation": "A queue removes the element that was added first, like people waiting in line."
+  },
+  {
+    "id": "algo-03",
+    "deck": "Algorithms",
+    "prompt": "Which data structure follows the Last In, First Out (LIFO) principle?",
+    "options": ["Queue", "Array", "Stack", "Hash table"],
+    "correctIndex": 2,
+    "explanation": "A stack removes the most recently added element first, like a pile of plates."
+  },
+  {
+    "id": "algo-04",
+    "deck": "Algorithms",
+    "prompt": "What is the average time complexity of Merge Sort?",
+    "options": ["O(n)", "O(n²)", "O(log n)", "O(n log n)"],
+    "correctIndex": 3,
+    "explanation": "Merge Sort splits the array in half repeatedly and merges the parts, which takes O(n log n) time."
+  },
+  {
+    "id": "algo-05",
+    "deck": "Algorithms",
+    "prompt": "What is the worst-case time complexity of Bubble Sort?",
+    "options": ["O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+    "correctIndex": 1,
+    "explanation": "Bubble Sort compares adjacent pairs in nested loops, giving O(n²) in the worst case."
+  },
+  {
+    "id": "algo-06",
+    "deck": "Algorithms",
+    "prompt": "Which traversal algorithm explores a graph level by level, starting from a source node?",
+    "options": [
+      "Depth-First Search",
+      "Binary search",
+      "Breadth-First Search",
+      "Quick sort"
+    ],
+    "correctIndex": 2,
+    "explanation": "Breadth-First Search visits all neighbors of a node before moving to the next level, using a queue."
+  },
+  {
+    "id": "algo-07",
+    "deck": "Algorithms",
+    "prompt": "What is required for binary search to work correctly?",
+    "options": [
+      "The data must be sorted",
+      "The data must contain only numbers",
+      "The data must have no duplicates",
+      "The data must be in a linked list"
+    ],
+    "correctIndex": 0,
+    "explanation": "Binary search relies on the data being sorted so it can discard half of the range at each step."
+  },
+  {
+    "id": "algo-08",
+    "deck": "Algorithms",
+    "prompt": "What is the average time to look up a value in a hash table?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n²)"],
+    "correctIndex": 0,
+    "explanation": "A good hash function maps a key directly to its position, so lookups take constant time on average."
+  },
+  {
+    "id": "algo-09",
+    "deck": "Algorithms",
+    "prompt": "What technique solves a problem by breaking it into smaller overlapping subproblems and storing their results?",
+    "options": [
+      "Brute force",
+      "Dynamic programming",
+      "Recursion without a base case",
+      "Random sampling"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dynamic programming saves the results of subproblems so they are not computed again."
+  },
+  {
+    "id": "algo-10",
+    "deck": "Algorithms",
+    "prompt": "What must every recursive function have to avoid running forever?",
+    "options": [
+      "A loop",
+      "A global variable",
+      "A base case",
+      "A return type of int"
+    ],
+    "correctIndex": 2,
+    "explanation": "A base case is the condition that stops the recursion; without it the function keeps calling itself until the stack overflows."
+  },
+  {
+    "id": "tech-01",
+    "deck": "General Tech",
+    "prompt": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing Update"
+    ],
+    "correctIndex": 0,
+    "explanation": "The CPU, or Central Processing Unit, is the main chip that executes instructions in a computer."
+  },
+  {
+    "id": "tech-02",
+    "deck": "General Tech",
+    "prompt": "What does HTTP stand for?",
+    "options": [
+      "High Transfer Text Program",
+      "HyperText Transfer Protocol",
+      "Hyper Terminal Transfer Process",
+      "Host Text Transmission Protocol"
+    ],
+    "correctIndex": 1,
+    "explanation": "HTTP is the protocol web browsers and servers use to exchange pages and data."
+  },
+  {
+    "id": "tech-03",
+    "deck": "General Tech",
+    "prompt": "Which of these is a version control system?",
+    "options": ["Docker", "Git", "Figma", "Postman"],
+    "correctIndex": 1,
+    "explanation": "Git tracks changes to files over time and lets many people work on the same project."
+  },
+  {
+    "id": "tech-04",
+    "deck": "General Tech",
+    "prompt": "What is the main purpose of an operating system?",
+    "options": [
+      "To browse the internet",
+      "To manage hardware and run applications",
+      "To store passwords",
+      "To compile code only"
+    ],
+    "correctIndex": 1,
+    "explanation": "The operating system manages hardware resources and provides the services that applications need to run."
+  },
+  {
+    "id": "tech-05",
+    "deck": "General Tech",
+    "prompt": "What does an IP address identify?",
+    "options": [
+      "A device on a network",
+      "A website's design",
+      "A user's password",
+      "A file's size"
+    ],
+    "correctIndex": 0,
+    "explanation": "An IP address is a unique number that identifies a device on a network so data can be sent to it."
+  },
+  {
+    "id": "tech-06",
+    "deck": "General Tech",
+    "prompt": "Which type of memory loses its data when the computer is turned off?",
+    "options": ["SSD", "Hard disk", "RAM", "USB flash drive"],
+    "correctIndex": 2,
+    "explanation": "RAM is volatile memory, so its contents are lost when the power goes off."
+  },
+  {
+    "id": "tech-07",
+    "deck": "General Tech",
+    "prompt": "What does SQL mainly work with?",
+    "options": ["Images", "Databases", "Network cables", "Fonts"],
+    "correctIndex": 1,
+    "explanation": "SQL (Structured Query Language) is used to create, read, update and delete data in relational databases."
+  },
+  {
+    "id": "tech-08",
+    "deck": "General Tech",
+    "prompt": "What does an API allow different software to do?",
+    "options": [
+      "Share the same screen",
+      "Communicate with each other",
+      "Run without electricity",
+      "Delete each other's files"
+    ],
+    "correctIndex": 1,
+    "explanation": "An API (Application Programming Interface) defines how one program can request data or services from another."
+  },
+  {
+    "id": "tech-09",
+    "deck": "General Tech",
+    "prompt": "What is the main purpose of a firewall?",
+    "options": [
+      "To speed up the internet",
+      "To store backups",
+      "To filter network traffic and block unauthorized access",
+      "To compress files"
+    ],
+    "correctIndex": 2,
+    "explanation": "A firewall monitors incoming and outgoing network traffic and blocks what breaks its security rules."
+  },
+  {
+    "id": "tech-10",
+    "deck": "General Tech",
+    "prompt": "What is cloud computing?",
+    "options": [
+      "Storing data only on your own phone",
+      "Using remote servers over the internet to store data or run services",
+      "A type of weather software",
+      "A way to print documents"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cloud computing delivers storage, processing and other services over the internet from remote servers."
+  }
+]
